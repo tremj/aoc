@@ -31,7 +31,6 @@ fn main() {
     }
 
     let program_string = build_optimal_program(freq);
-    println!("optimal string: {}", program_string);
     prev_char = 'r';
     result = 0;
 
